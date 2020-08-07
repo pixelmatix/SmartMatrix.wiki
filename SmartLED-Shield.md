@@ -1,5 +1,3 @@
-# SmartLED Shield
-
 The SmartLED Shield is a shield designed to drive HUB75 LED panels and APA102 individually addressable LED strips.
 
 ## Versions

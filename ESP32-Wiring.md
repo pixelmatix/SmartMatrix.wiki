@@ -1,0 +1,1 @@
+_Todo: describe options for wiring the ESP32 here._

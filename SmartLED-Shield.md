@@ -16,3 +16,7 @@ _Todo: embed the video from the [Crowd Supply campaign](https://www.crowdsupply.
 _Todo: add information on how it works. Level shifters and address multiplexing. Link to schematics and board files._
 
 Some information is [here](http://docs.pixelmatix.com/SmartMatrix/shieldref.html), but it is out of date.
+
+## Jumpers
+
+_Todo: describe the solderable jumpers and what they do, and how to configure them in software._

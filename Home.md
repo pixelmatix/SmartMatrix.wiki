@@ -1,6 +1,6 @@
 # SmartMatrix Wiki
 
-This Wiki is intended to be the future home of documentation for the upcoming SmartMatrix 4.0 release. For now, this serves as a place to document the **teensy4** branch and keep track of documentation to-do items.
+This Wiki is intended to be the future home of documentation for the upcoming SmartMatrix 4.0 release. For now, this serves as a place to document the **teensy4** branch and keep track of documentation to-do items.  If a feature is listed as being included in SmartMatrix 4.0, and SmartMatrix 4.0 hasn't been released yet, look for it in the  **teensy4** branch.
 
 SmartMatrix is a library that makes it easy to display graphics and scrolling text on RGB LED matrix panels (sometimes called "HUB75") using a Teensy or ESP32 microcontroller. The newest branch of the library [can be found here](https://github.com/pixelmatix/SmartMatrix/tree/teensy4).
 

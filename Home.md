@@ -1,27 +1,39 @@
 # SmartMatrix Wiki
 
-This Wiki is intended to be the future home of documentation for the upcoming SmartMatrix 4.0 release. For now, this serves as a place to document the **teensy4** branch and keep track of documentation to-do items.  If a feature is listed as being included in SmartMatrix 4.0, and SmartMatrix 4.0 hasn't been released yet, look for it in the  **teensy4** branch.
+This Wiki is the home of SmartMatrix Library documentation as of the SmartMatrix 4.0 release.
 
-SmartMatrix is a library that makes it easy to display graphics and scrolling text on RGB LED matrix panels (sometimes called "HUB75") using a Teensy or ESP32 microcontroller. The newest branch of the library [can be found here](https://github.com/pixelmatix/SmartMatrix/tree/teensy4).
+SmartMatrix is a library that makes it easy to display graphics and scrolling text on [[HUB75 RGB LED matrix panels|HUB75 Panels]] using a Teensy or ESP32 microcontroller.
 
 ## Getting Started
+
 To use the SmartMatrix library to control an LED panel, you need the following:
 * HUB75 RGB LED panel
     * Adafruit, Sparkfun, and other distributors carry panels that are known to be compatible with SmartLED Shield and the SmartMatrix library, but most panels on AliExpress and other sources are compatible as well.
+    * See more details on [[HUB75 Panels here|HUB75 Panels]]
     * An external 5V power supply is required.
 * One of the following supported microcontrollers:
     * Teensy 4.0/4.1
     * Teensy 3.2/3.5/3.6/LC
-    * ESP32 (experimental support)
+    * ESP32 (experimental support): [[More info|ESP32 Port]]
 * [[SmartLED Shield]]:
-    * SmartLED Shield For Teensy 4 is [coming soon](https://www.crowdsupply.com/pixelmatix/smartled-shield-for-teensy-4).
-    * SmartLED Shield For Teensy 3 is available from [[several distributors|Distributors]]. This shield can be used with Teensy 4.0/4.1 using a [[special adapter|T4 to T3 Adapter]].
-    * [[See here for ESP32 wiring|ESP32 Wiring]].
+    * SmartLED Shield For Teensy 4
+        * [More Details and Assembly Instructions](http://docs.pixelmatix.com/SmartMatrix/shield-t4.html)
+        * [Buy SmartLED Shield for Teensy 4]((http://docs.pixelmatix.com/SmartMatrix/shop.html)
+    * SmartLED Shield For Teensy 3
+        * [More Details and Assembly Instructions](http://docs.pixelmatix.com/SmartMatrix/shield-v4.html)
+        * [Buy SmartLED Shield for Teensy 4]((http://docs.pixelmatix.com/SmartMatrix/shop.html)
+    * Open Source Hardware details for the shields are in the SmartMatrix Library repository under [/extras/hardware](https://github.com/pixelmatix/SmartMatrix/tree/master/extras/hardware)
+    * There's no official SmartLED Shield for ESP32 but you can wire something up yourself, learn about the [[ESP32 Port]]
 
-See [[Installation]] for step-by-step instructions to get the library installed, and see [[Examples]] to run the demos.
+See Installation Instructions in the [README doc](https://github.com/pixelmatix/SmartMatrix/)
+
+## Migrating SmartMatrix 3.x Sketches to SmartMatrix 4.0
+
+See [MIGRATION doc](https://github.com/pixelmatix/SmartMatrix/MIGRATION.md)
 
 ## More Information
+
 * See [[Features]] for a description of the major features of the library.
-* See [[Hardware]] for the differences in support for different boards.
-* See [[APA102]] for information on connecting APA102 individually addressable LED strips to the SmartLED Shield.
+* See [[APA102 LEDs]] for information on connecting APA102 individually addressable LED strips to the SmartLED Shield.
 * [[Troubleshooting]]
+

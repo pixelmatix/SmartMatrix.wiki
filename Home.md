@@ -2,7 +2,7 @@
 
 This Wiki is the home of SmartMatrix Library documentation as of the SmartMatrix 4.0 release.
 
-SmartMatrix is a library that makes it easy to display graphics and scrolling text on [[HUB75 RGB LED matrix panels|HUB75 Panels]] using a Teensy or ESP32 microcontroller.
+SmartMatrix Library is designed to refresh [[HUB75 LED matrix panels|HUB75 Panels]] and [[APA102-compatible addressable LEDs|APA102 LEDs]] with high quality graphics, using simple Arduino sketches.
 
 ## Getting Started
 
@@ -15,7 +15,7 @@ To use the SmartMatrix library to control an LED panel, you need the following:
     * Teensy 4.0/4.1
     * Teensy 3.2/3.5/3.6/LC
     * ESP32 (experimental support): [[More info|ESP32 Port]]
-* [[SmartLED Shield]]:
+* SmartLED Shield:
     * SmartLED Shield For Teensy 4
         * [More Details and Assembly Instructions](http://docs.pixelmatix.com/SmartMatrix/shield-t4.html)
         * [Buy SmartLED Shield for Teensy 4]((http://docs.pixelmatix.com/SmartMatrix/shop.html)

@@ -1,19 +1,16 @@
-[[Overview|Home]]
-[[HUB75 Panels]]
-[[APA102 LEDs]]
-[[Hardware]]
-[[Features]]
-[[Installation]]
-[[Troubleshooting]]
+[[Overview|Home]]  
+[[Features]]  
+[[HUB75 Panels]]  
+[[APA102 LEDs]]  
+[[ESP32 Port]]  
+[[MatrixHardware Header]]  
+[[T4 to T3 Adapter]]  
+[[Troubleshooting]]  
+<!-- Future
 
-[[MatrixHardware Header]]
-[[Migration]]
+ -->
 
 ### Advanced
 
-[[Multi Row Panels]]
-[[PSRAM Expansion]]
-
-[[SmartLED Shield]]
-[[ESP32 Port]]
-[[T4 to T3 Adapter]]
+[[Multi Row Panels]]  
+[[PSRAM Expansion]]  

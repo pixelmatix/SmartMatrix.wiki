@@ -6,11 +6,11 @@
 [[MatrixHardware Header]]  
 [[T4 to T3 Adapter]]  
 [[Troubleshooting]]  
-<!-- Future
-
- -->
 
 ### Advanced
 
 [[Multi Row Panels]]  
+
+<!-- Future
 [[PSRAM Expansion]]  
+ -->

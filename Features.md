@@ -33,6 +33,8 @@ You can learn more about how the Layers work through the examples:
 - Example Adafruit_Gfx: shows how to use Adafruit_GFX functions with the new layers
 - MultipleTextLayersGfx: Improved version of MultipleTextLayers, includes Adafruit_GFX fonts, and shows how to allocate the appropriate amount of space in the layer to display text
 
+-----
+
 _Todo: add a description of the setup code and layer functions here, as well as the utility functions (setRotation, setRefreshRate, setBrightness, getScreenWidth, getScreenHeight, getRefreshRate, getdmaBufferUnderrunFlag, getRefreshRateLoweredFlag, countFPS). Don't need an in depth description of the refresh API._
 
 Some information can be found here, but is out of date:

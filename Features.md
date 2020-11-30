@@ -10,7 +10,7 @@ You may not want to switch as the new Mono Layer is less RAM efficient when usin
 
 There is now a new `SMLayerBackgroundGFX` layer (equivalent to `SMLayerBackground`) and new `SMLayerGFXMono` layer (equivalent to `SMLayerIndexed` and `SMLayerScrolling` combined). Both layers inherit from Adafruit_GFX, so you can use any of the Adafruit_GFX library functions with the new layers. 
 
-Adafruit_GFX uses `uint16_t` (equivalent to `rgb16` or `rgb565`) to store colors, which is a downgrade if you’re using `rgb24` or `rgb48` in SmartMatrix Library to store your colors, so there are wrapper functions in the layers that take the `rgb24`/rgb48` color, store it while Adafruit_GFX is doing the drawing, and pass it through to the actual `drawPixel(rgb24)`/`drawPixel(rgb48)` functions.
+Adafruit_GFX uses `uint16_t` (equivalent to `rgb16` or `rgb565`) to store colors, which is a downgrade if you’re using `rgb24` or `rgb48` in SmartMatrix Library to store your colors, so there are wrapper functions in the layers that take the `rgb24`/`rgb48` color, store it while Adafruit_GFX is doing the drawing, and pass it through to the actual `drawPixel(rgb24)`/`drawPixel(rgb48)` functions.
 
 ### Backwards Compatibility
 

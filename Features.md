@@ -14,7 +14,9 @@ Adafruit_GFX uses `uint16_t` (equivalent to `rgb16` or `rgb565`) to store colors
 
 ### Backwards Compatibility
 
-The only major change that needs to be made that would break compilation of existing sketches when using the new Layers is adding explicit casts between FastLED’s `CRGB` type and `rgb24`. See FastLED_Functions for an example.
+When compiling existing SmartMatrix Library 3.x sketches using FastLED and the new Layers, you will get errors unless you add explicit casts when assigning FastLED’s `CRGB` to `rgb24`. See FastLED_Functions for an example.
+
+You will likely notice scrolling text isn't displaying properly if you use long strings, read on for more details:
 
 ### Memory Allocation for Scrolling Layer
 

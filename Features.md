@@ -14,9 +14,9 @@ Adafruit_GFX uses `uint16_t` (equivalent to `rgb16` or `rgb565`) to store colors
 
 ### Backwards Compatibility
 
-When compiling existing SmartMatrix Library 3.x sketches using FastLED and the new Layers, you will get errors unless you add explicit casts when assigning FastLED’s `CRGB` to `rgb24`. See FastLED_Functions for an example.
+When compiling existing SmartMatrix Library 3.x sketches using FastLED, you will get errors unless you add explicit casts when assigning FastLED’s `CRGB` to `rgb24`.  With the new uint16_t conversions for Adafruit_GFX, the compiler gets confused as to which type we want, even though this sketch doesn’t use the new layers.  See FastLED_Functions for an example.
 
-You will likely notice scrolling text isn't displaying properly if you use long strings, read on for more details:
+You will likely notice scrolling text isn't displaying properly if you use long strings with the new scrolling Layer, read on for more details:
 
 ### Memory Allocation for Scrolling Layer
 
@@ -29,9 +29,9 @@ Previously, for scrolling text functionality, 1bpp was allocated for the viewabl
 
 You can learn more about how the Layers work through the examples:
 
-- MultipleTextLayers: optionally use Adafruit_GFX layers, improving refresh rate
-- Updated FeatureDemo: add “GFX” layer support option, noting that due to the long strings used in the demo, the scrolling text Layer needs more RAM allocated
-- Updated FastLED_Functions: add explicit cast from CRGB to rgb24. With new uint16_t conversions for Adafruit_GFX, the compiler gets confused as to which type we want, even though this sketch doesn’t use the new layers
+- MultipleTextLayers: optionally uses Adafruit_GFX layers, improving refresh rate
+- FeatureDemo: updated to support GFX Layers, noting that due to the long strings used in the demo, the scrolling text Layer needs more RAM allocated
+- FastLED_Functions: add explicit cast from CRGB to rgb24.
 - Example Adafruit_Gfx: shows how to use Adafruit_GFX functions with the new layers
 - MultipleTextLayersGfx: Improved version of MultipleTextLayers, includes Adafruit_GFX fonts, and shows how to allocate the appropriate amount of space in the layer to display text
 

@@ -1,4 +1,4 @@
-## Adafruit_GFX Layers:
+## Adafruit_GFX Layers
 
 New in SmartMatrix Library 4.0 are the "GFX" Layers, which use the [Adafruit_GFX library](https://github.com/adafruit/Adafruit-GFX-Library) for drawing and fonts.  The Layers were written to be mostly backwards compatible with the Background, Indexed, and Scrolling Layers in SmartMatrix 3.x, but there are some key differences.
 

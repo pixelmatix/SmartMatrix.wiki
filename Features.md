@@ -24,7 +24,8 @@ Previously, for scrolling text functionality, 1bpp was allocated for the viewabl
 
 ### Getting Started:
 
-1. Install Adafruit_GFX
+1. Install Adafruit_GFX (1.3.0 or later)
+  - If you see errors like `error: 'textsize_y' was not declared in this scope`, upgrade Adafruit_GFX to 1.3.0 or later
 2. Add `#define USE_ADAFRUIT_GFX_LAYERS` above `#include <SmartMatrix.h>` in your sketch
 
 You can learn more about how the Layers work through the examples:

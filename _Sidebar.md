@@ -10,7 +10,9 @@
 ### Advanced
 
 [[Multi Row Panels]]  
-
 <!-- Future
 [[PSRAM Expansion]]  
+[[Release Notes]]  
+[[HUB12 Panels]]
+[[MatrixHardware Files]]
  -->

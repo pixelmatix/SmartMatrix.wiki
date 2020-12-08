@@ -18,10 +18,10 @@ To use the SmartMatrix library to control an LED panel, you need the following:
 * SmartLED Shield:
     * SmartLED Shield For Teensy 4
         * [More Details and Assembly Instructions](http://docs.pixelmatix.com/SmartMatrix/shield-t4.html)
-        * [Buy SmartLED Shield for Teensy 4]((http://docs.pixelmatix.com/SmartMatrix/shop.html)
+        * [Buy SmartLED Shield for Teensy 4](http://docs.pixelmatix.com/SmartMatrix/shop.html)
     * SmartLED Shield For Teensy 3
         * [More Details and Assembly Instructions](http://docs.pixelmatix.com/SmartMatrix/shield-v4.html)
-        * [Buy SmartLED Shield for Teensy 4]((http://docs.pixelmatix.com/SmartMatrix/shop.html)
+        * [Buy SmartLED Shield for Teensy 4](http://docs.pixelmatix.com/SmartMatrix/shop.html)
     * Open Source Hardware details for the shields are in the SmartMatrix Library repository under [/extras/hardware](https://github.com/pixelmatix/SmartMatrix/tree/master/extras/hardware)
     * There's no official SmartLED Shield for ESP32 but you can wire something up yourself, learn about the [[ESP32 Port]]
 

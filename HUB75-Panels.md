@@ -38,7 +38,7 @@ Some panels drive more than one row per RGB channel at a time, and are more diff
 
 ### "AB"/"AC"/"ABC" Panels
 
-Some panels include a chipset that requires a series of pulses on the A and B ("AB") or A and C ("AC") or ("ABC") lines while the latch signal is high, to change which row is driven.  This is a significant departure from how the generic panels work, and is incompatible with how SmartMatrix Library and SmartMatrix/SmartLED Shield hardware was intended to work.
+Some panels include a chipset that requires a series of pulses on the A and B ("AB") or A and C ("AC" or "ABC") lines while the latch signal is high, to change which row is driven.  This is a significant departure from how the generic panels work, and is incompatible with how SmartMatrix Library and SmartMatrix/SmartLED Shield hardware was intended to work.
 
 How would you know if you had one of these panels?  Here's an incomplete list of clues:
 
@@ -63,8 +63,7 @@ If you're ordering from a vendor that may send you panels incompatible with Smar
 - ICN2028BP
 - FM6124
 - DP5220X
-- ICN2028AP.
-
+- ICN2028AP
 
 Reference: https://community.pixelmatix.com/t/new-p2-1-32-scan-64-64-led-panel-with-different-ic-chip-controller/281/15
 

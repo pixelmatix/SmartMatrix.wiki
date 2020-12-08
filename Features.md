@@ -17,7 +17,7 @@ You can add multiple Layers, to your sketch, the only limit is available memory 
 
 You can customize or make your own Layers added to your sketch folder if you want.  See the [Continuum sketch](https://github.com/pixelmatix/Continuum) on GitHub for an example that uses a custom Layer.
 
-The new Adafruit_GFX Layers can be used in the same way as the main Layers, but have some important differences, see the section below.
+The new Adafruit_GFX Layers can be used in the same way as the main Layers, but have some important differences, see the [section below](#adafruit_gfx-layers).
 
 ## API
 

@@ -81,6 +81,8 @@ Some information can be found here, but is out of date:
 
 https://github.com/pixelmatix/SmartMatrix/blob/master/MIGRATION.md
 
-http://docs.pixelmatix.com/SmartMatrix/library.html## ESP32
+http://docs.pixelmatix.com/SmartMatrix/library.html
+
+## ESP32
 * The ESP32 Platform is not fully supported like Teensy 3 and 4, and there aren't plans to complete all the features
 * See [[ESP32 Port]]

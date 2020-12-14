@@ -6,8 +6,9 @@
 [[MatrixHardware Header]]  
 [[T4 to T3 Adapter]]  
 [[Troubleshooting]]  
+[[Fadecandy]]  
 <!-- Future
-[[Examples]]
+[[Examples]]  
  -->
 
 ### Advanced

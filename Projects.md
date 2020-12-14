@@ -18,11 +18,25 @@ https://www.instructables.com/Continuum-Slow-Motion-LED-Art-Display/
 
 https://www.instructables.com/SmartMatrix-Dynamic-LED-Art-Display/
 
+## Holiday Wreath by Garrett Mace
+
+![](photos/macegrWreath.gif)
+
+https://twitter.com/macegr/status/1209635070996148225
+
+https://twitter.com/macegr/status/1202460001832357889
+
 ## LED Graduation Cap
 
 ![](photos/graduationcap.jpg)
 
 https://www.youtube.com/watch?v=y1Dur1CGF1s
+
+## "Physicalizing a Pixel" Workshop from Creative Applications Network
+
+![](photos/PhysicalisingAPixel.jpg)
+
+https://www.creativeapplications.net/processing/physicalising-a-pixel-led-matrix-display-tutorial-document-1-workshop/
 
 ## Please Add Your Projects To The Wiki!
 

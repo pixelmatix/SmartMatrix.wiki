@@ -14,6 +14,8 @@ https://www.instructables.com/Continuum-Slow-Motion-LED-Art-Display/
 
 ## SmartMatrix Display
 
+![SmartMatrix Display Demo](photos/SmartMatrixDisplay.gif)
+
 https://www.instructables.com/SmartMatrix-Dynamic-LED-Art-Display/
 
 ## LED Graduation Cap

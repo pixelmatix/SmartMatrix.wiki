@@ -28,7 +28,7 @@ zigzag = false
 
 ### SmartMatrix with Teensy 4.0/4.1
 
-The Fadecandy fork also has a new device class added to the server to add support for driving a Teensy 4.0/4.1 driving a SmartMatrix display.  This "teensy4" device uses a different prototcol than the Teensy 3.1/3.2 SmartMatrix device.  See `/examples/config/teensy4*.json` for examples of using the server.  The "teensy4" device is significantly different from the "fadecandy" device as it uses simple serial communication over USB CDC.  The Teensy 4 uses USB High Speed with a lot more bandwidth than the Teensy 3's USB Full Speed, so having an optimized protocol isn't as important.
+The Fadecandy fork also has a new device class added to the server to add support for driving a Teensy 4.0/4.1 driving a SmartMatrix display.  This "teensy4" device uses a different protocol than the Teensy 3.1/3.2 SmartMatrix device.  See `/examples/config/teensy4*.json` for examples of using the server.  The "teensy4" device is significantly different from the "fadecandy" device as it uses simple serial communication over USB CDC.  The Teensy 4 uses USB High Speed with a lot more bandwidth than the Teensy 3's USB Full Speed, so having an optimized protocol isn't as important.
 
 The Teensy 4 has enough CPU, RAM, and USB bandwidth to transfer over 10,000 pixels at 60FPS, and refresh a HUB75 panel with 36-bit color, at 240Hz refresh rate.
 

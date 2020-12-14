@@ -15,7 +15,7 @@ There are many types of APA102-compatible LEDs available, most seem to be clones
     - GBC uses current control and not PWM, and doesn't show flickering on camera
     - Minor visible stepping when used with `SM_APA102_OPTIONS_GBC_MODE_DEFAULT` to fade between single low brightness colors.  In practice when displaying a typical pattern, the stepping isn't visible.
 
-SmartMatrix Library can drive LEDs in a serpentine matrix pattern (where every row reverses direction), or a single strip of LEDs.  If you need to drive LEDs in a more complex layout, please post to [SmartMatrix Community](community.pixelmatix.com) and we can try to come up with a solution.
+SmartMatrix Library can drive LEDs in a serpentine matrix pattern (where every row reverses direction), or a single strip of LEDs.  There's work on a solution for mapping tiled smaller panels or arbitrarily mapped LEDs being discussed on [SmartMatrix Community](https://community.pixelmatix.com)[https://community.pixelmatix.com/t/apa102-large-matrix-of-multiple-8x8-panels/819/].
 
 The default clock frequency is 5MHz, a value that is supported by most lengths of LEDs.  APA102-compatible LEDs claim to support high frequencies, but high frequencies will [fail at longer lengths](https://www.pjrc.com/why-apa102-leds-have-trouble-at-24-mhz/).  See the `FastLed_Panel_Plus_Apa102` example for details on how to change the frequency.
 

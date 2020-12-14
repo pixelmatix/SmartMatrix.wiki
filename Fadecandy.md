@@ -32,7 +32,7 @@ The Fadecandy fork also has a new device class added to the server to add suppor
 
 The Teensy 4 has enough CPU, RAM, and USB bandwith to transfer over 10,000 pixels at 60FPS, and refresh a HUB75 panel with 36-bit color, at 240Hz refresh rate.
 
-While this device is fairly functinoal, there are still some unfinished features:
+While this device is fairly functional, there are still some unfinished features:
 
 - The "color" settings are ignored, the device just does simple color (gamma) correction using on on-device lookup table
 - You can't reorder the color channels, it's fixed as RGB order (alternate RGB order is probably of limited use for this device)

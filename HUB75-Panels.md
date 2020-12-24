@@ -2,11 +2,28 @@
 
 HUB75 RGB panels are typically used for LED billboards (e.g. Times Square), making them cost-effective and readily available.  They're much cheaper per-pixel than addressable LEDs, and available in a wide range of pixel pitch (as of now, 2 mm spacing up to 10 mm spacing per LED).  They do require an external controller to continually send data to the panels to refresh them line by line, and that's where the SmartLED Shield and SmartMatrix library come in.  Adafruit, Sparkfun, and other distributors carry panels that are known to be compatible with SmartLED Shield and the SmartMatrix library, but most panels on AliExpress and other sources are compatible as well.
 
+![HUB75 Panels](photos/hub75panels.jpg)
+
+There doesn't seem to be an official standard for these displays, but they usually have the same 2x8 connector and "HUB75" pinout for connecting to a controller board.  Power is supplied to the displays through a separate connection: either two screw terminals, or a 4-pin 0.156" spacing connector.
+
 The pixel pitch and "RGB" are good search terms on Aliexpress, e.g. "P6 RGB" for a 6 mm pitch RGB HUB75 panel.
 
 Despite what they look like when refreshed at a high rate, the panels typically only display two rows of pixels at a time, with each pixel either in a fully on or fully off state.  We see a full image with high color depth as a result of SmartMatrix Library updating the content of the rows two at a time, toggling the LEDs on and off, and cycling through the rows at a high rate of speed.
 
-_Todo: Add image of HUB75 Pinout_
+![HUB75 Pinout](photos/HUB75_pinout.jpg)
+
+The SmartMatrix Library and SmartMatrix Shield has been tested with many panels from Adafruit and SparkFun, as well as Chinese vendors.  If you're unsure of compatibility, please post a link to the panel you're interested in to the [SmartMatrix Community](https://community.pixelmatix.com)
+
+## Power
+
+These panels can draw a large amount of current when displaying full white on all pixels at full brightness.  When displaying other graphics, there will usually be a mix of light and dark pixels, and you may run your panels at less than 100% brightness, so it's hard to estimate the power supply size needed.
+
+For a P6 panel, you can estimate the max current per fully lit LED is about 60mA.  Smaller pitch panels have smaller LEDs that draw less current.  Larger pitch panels may have larger LEDs that draw more.  A typical panel draws only two rows at a time, across the width of a panel.  A 64x32 P6 panel may draw up to 64*2*60mA = 7.68A current!
+
+Here's an article that shows some power supply current measurements for these panels:  
+[Octoscroller - NYC Resistor](http://www.nycresistor.com/2013/09/12/octoscroller/)
+
+A 16x32 and 32x32 panel will have similar current draw, which may seem strange at first examination, but both panels only light up two rows at a time when refreshing (one in the top half and one in the bottom half).  At any moment in time, either display will only have up to 64 LEDs lit at once.  The 16x32 panel scans through eight row pairs per frame, and the 32x32 panels scans through 16 row pairs per frame.  The 32x32 panel refreshes twice the number of rows, but spends half the amount of time driving each row.
 
 ## Generic Panels
 
@@ -38,7 +55,9 @@ Some panels drive more than one row per RGB channel at a time, and are more diff
 
 ### "AB"/"AC"/"ABC" Panels
 
-Some panels include a chipset that requires a series of pulses on the A and B ("AB") or A and C ("AC" or "ABC") lines while the latch signal is high, to change which row is driven.  This is a significant departure from how the generic panels work, and is incompatible with how SmartMatrix Library and SmartMatrix/SmartLED Shield hardware was intended to work.
+There are some high pixel density panels, e.g. 64x64 with 2.5mm pitch, that have only "A" and "B" address lines despite being specified as /32 scan (normally should have 5 address lines "A,B,C,D,E").  They use a shift register for updating the address, instead of directly driving the address lines.  
+
+These panels have a chipset that requires a series of pulses on the A and B ("AB") or A and C ("AC" or "ABC") lines while the latch signal is high, to change which row is driven.  This is a significant departure from how the generic panels work, and is incompatible with how SmartMatrix Library and SmartMatrix/SmartLED Shield hardware was intended to work.
 
 How would you know if you had one of these panels?  Here's an incomplete list of clues:
 

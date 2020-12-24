@@ -59,6 +59,41 @@ const uint8_t kPanelType = SM_PANELTYPE_HUB75_32ROW_MOD16SCAN;   // Choose the c
 const uint32_t kMatrixOptions = (SM_HUB75_OPTIONS_NONE);        // see docs for options: https://github.com/pixelmatix/SmartMatrix/wiki
 ```
 
+- `COLOR_DEPTH`
+    - Choose the color depth used for storing pixels in the layers: 24 or 48
+    - 24 is good for most sketches
+    - If the sketch uses type `rgb24` directly, COLOR_DEPTH must be 24
+- `kMatrixWidth`
+    - Set to the width of your display, must be a multiple of 8
+- `kMatrixHeight`
+    - Set to the height of your display
+- `kRefreshDepth`
+    - Tradeoff of color quality vs refresh rate, max brightness, and RAM usage.
+    - 36 is typically good, drop down to 24 if you need to.
+    - On Teensy you can use any multiple of 3, up to 48: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48.
+    - On ESP32, you're limited to these values: 24, 36, 48
+- `kDmaBufferRows`
+    - Known working values: 2-4
+    - Use 2 to save RAM, and increase to keep from dropping frames and automatically lowering refresh rate
+    - (This isn't used on ESP32, leave as default)
+- `kPanelType`
+    - For the most common panels, `kPanelType` is one of the three values below, chosen easily from your panel's height (number of rows):
+        - `SM_PANELTYPE_HUB75_32ROW_MOD16SCAN`
+        - `SM_PANELTYPE_HUB75_16ROW_MOD8SCAN`
+        - `SM_PANELTYPE_HUB75_64ROW_MOD32SCAN`
+    - Some panels light up more than two rows at a time, and have more complex mapping.  See details in [[Hub75-Panels]] and [[Multi-Row-Panels]].
+        - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD2SCAN`
+        - `SM_PANELTYPE_HUB12_16ROW_32COL_MOD4SCAN`
+        - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN`
+        - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V2`
+    - These values are used just for reverse engineering your Multi Row Panel using the `MultiRowRefreshMapping` example sketch
+        - `SM_PANELTYPE_HUB75_4ROW_MOD2SCAN`
+        - `SM_PANELTYPE_HUB75_8ROW_MOD4SCAN`
+        - `SM_PANELTYPE_HUB75_2ROW_MOD1SCAN`
+    - Note for backwards compatibility with SmartMatrix Library 3.x, you can use `SMARTMATRIX_HUB75` instead of `SM_PANELTYPE_HUB75`, e.g. `SMARTMATRIX_HUB75_32ROW_MOD16SCAN`
+- `kMatrixOptions`
+    - See more details [below](#Matrix-Initialization-Options)
+
 Depending on what layers you're using, you'll want to describe the layer options next.  The default option of "NONE" is usually correct:
 
 ```

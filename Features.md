@@ -59,7 +59,7 @@ const uint8_t kPanelType = SM_PANELTYPE_HUB75_32ROW_MOD16SCAN;   // Choose the c
 const uint32_t kMatrixOptions = (SM_HUB75_OPTIONS_NONE);        // see docs for options: https://github.com/pixelmatix/SmartMatrix/wiki
 ```
 
-Depending on what layers you're using, you'll want to describe the layer options next.  They're usually the default of "NONE":
+Depending on what layers you're using, you'll want to describe the layer options next.  The default option of "NONE" is usually correct:
 
 ```
 const uint8_t kBackgroundLayerOptions = (SM_BACKGROUND_OPTIONS_NONE);
@@ -102,7 +102,7 @@ typedef struct rgb24 {
 } rgb24;
 ```
 
-`rgb48` can also be used if your sketch needs it, but most use cases are fine with `rgb24`.
+`rgb48` can also be used if your sketch needs it, but most times you only need `rgb24`.
 
 ```
 rgb24 myColor = {0xff, 0xff, 0xff}; // white
@@ -201,7 +201,7 @@ SmartMatrix Library differences from Adafruit Graphics Library:
 
 - Color is set using type `rgb24` not `uint16_t`
 - Additional functions are available for filled shapes with an outline around the shape
-- Multiple font size options are available for drawing characters and scrolling text
+- SmartMatrix Library uses its own set of fonts, and doesn't support scaling
 - Scaling the fonts is not available as it is better to use a large size font directly
 - Not implemented: Advanced character drawing functions using `print()`
 
@@ -333,9 +333,9 @@ Set multiple options like this:
 **Panel Layout Options**
 
 - `SM_HUB75_OPTIONS_C_SHAPE_STACKING`
-    - See notes [above](#Chaining and Stacking Multiple Panels)
+    - See notes [above](#Chaining-and-Stacking-Multiple-Panels)
 - `SM_HUB75_OPTIONS_BOTTOM_TO_TOP_STACKING`
-    - See notes [above](#Chaining and Stacking Multiple Panels)
+    - See notes [above](#Chaining-and-Stacking-Multiple-Panels)
 
 **Teensy 4 Specific Options**
 

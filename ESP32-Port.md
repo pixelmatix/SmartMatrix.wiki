@@ -23,6 +23,7 @@ The SmartMatrix Library ESP32 port at a low level is based on Sprite_TM's [ESP32
   - Only updating panel buffers when there are Layer changes, reducing CPU usage even further
   - APA102 strip support (bringing to parity with the new Teensy APA102 driver that's in this branch)
   - C-shaped Chaining of panels to create multiple rows is broken (Z-shaped is working)
+  - The panel stacking order is reversed, bottom to top is the default and `SM_HUB75_OPTIONS_BOTTOM_TO_TOP_STACKING` sets top to bottom stacking
   - Refresh fails at higher display sizes: 128x32 is largest that has been seen working.  Not sure about cause of failure
   - Not all examples work on the ESP32 platform
     - SpectrumAnalyzer requires Teensy

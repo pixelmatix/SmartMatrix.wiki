@@ -2,7 +2,9 @@
 
 HUB75 RGB panels are typically used for LED billboards (e.g. Times Square), making them cost-effective and readily available.  They're much cheaper per-pixel than addressable LEDs, and available in a wide range of pixel pitch (as of now, 2 mm spacing up to 10 mm spacing per LED).  They do require an external controller to continually send data to the panels to refresh them line by line, and that's where the SmartLED Shield and SmartMatrix library come in.  Adafruit, Sparkfun, and other distributors carry panels that are known to be compatible with SmartLED Shield and the SmartMatrix library, but most panels on AliExpress and other sources are compatible as well.
 
-![HUB75 Panels](photos/hub75panels.jpg)
+<p align="center"><img src="https://github.com/pixelmatix/SmartMatrix/wiki/photos/hub75panels.jpg" alt="" width="50%" /></p>
+
+<p align="center"><i>HUB75 Panels Ranging from P2 to P10 pitch</i></p>
 
 There doesn't seem to be an official standard for these displays, but they usually have the same 2x8 connector and "HUB75" pinout for connecting to a controller board.  Power is supplied to the displays through a separate connection: either two screw terminals, or a 4-pin 0.156" spacing connector.
 
@@ -10,7 +12,9 @@ The pixel pitch and "RGB" are good search terms on Aliexpress, e.g. "P6 RGB" for
 
 Despite what they look like when refreshed at a high rate, the panels typically only display two rows of pixels at a time, with each pixel either in a fully on or fully off state.  We see a full image with high color depth as a result of SmartMatrix Library updating the content of the rows two at a time, toggling the LEDs on and off, and cycling through the rows at a high rate of speed.
 
-![HUB75 Pinout](photos/HUB75_pinout.jpg)
+<p align="center"><img src="https://github.com/pixelmatix/SmartMatrix/wiki/photos/HUB75_pinout.jpg" alt="" width="50%" /></p>
+
+<p align="center"><i>HUB75 Pinout ("HUB75E" with addresses A-E)</i></p>
 
 The SmartMatrix Library and SmartMatrix Shield has been tested with many panels from Adafruit and SparkFun, as well as Chinese vendors.  If you're unsure of compatibility, please post a link to the panel you're interested in to the [SmartMatrix Community](https://community.pixelmatix.com)
 

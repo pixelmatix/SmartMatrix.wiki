@@ -37,6 +37,7 @@ While this device is fairly functional, there are still some unfinished features
 - The "color" settings are ignored, the device just does simple color (gamma) correction using on on-device lookup table
 - You can't reorder the color channels, it's fixed as RGB order (alternate RGB order is probably of limited use for this device)
 - CMAKE hasn't been fully updated to compile all the latest changes (please help with this if you need CMAKE)
+- The server has only been compiled on MacOS so far. Please help with this if you can improve the Makefile, or post to let us know it's working or broken at [SmartMatrix Community](https://community.pixelmatix.com)
 - There's some other minor "TODO"s listed in teensy4device.cpp
 
 There are several Processing examples updated for running on SmartMatrix: /examples/processing/smartmatrix*

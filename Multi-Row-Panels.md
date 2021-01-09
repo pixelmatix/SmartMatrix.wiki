@@ -20,10 +20,11 @@ See `MultiRowRefreshMapping.ino` example sketch for more details on how to find 
 
 Try these existing maps for multi-row panels:
 	
-	- `SM_PANELTYPE_HUB75_16ROW_32COL_MOD2SCAN`
-	- `SM_PANELTYPE_HUB12_16ROW_32COL_MOD4SCAN`
-	- `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN`
-	- `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V2`
+- `SM_PANELTYPE_HUB75_16ROW_32COL_MOD2SCAN`
+- `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN`
+- `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V2`
+- `SM_PANELTYPE_HUB75_32ROW_64COL_MOD8SCAN`
+- `SM_PANELTYPE_HUB75_64ROW_64COL_MOD16SCAN`
 
 ## How to use MultiRowRefreshMapping sketch
 
@@ -79,7 +80,6 @@ Map corresponding to this example panel and the example photo:
 
 Add this map and panel definition to SmartMatrix Library:
 
-- Follow the format in `PanelMaps.cpp`, and add your map with a unique name
 - Open `SmartMatrixCommonHub75.h`, add a new definition at the top for your panel.  Give it the format
 - `SM_PANELTYPE_NUMROW_NUMCOL_MODNSCAN` filling in `NUMROW`, `NUMCOL`, `MODNSCAN` 
 - Add entries for your new panelType to the `CONVERT_PANELTYPE_TO_`... Definitions
@@ -88,8 +88,9 @@ Add this map and panel definition to SmartMatrix Library:
   - `CONVERT_PANELTYPE_TO_MATRIXSCANMOD` - This is just the MOD_N_SCAN value for your panel
   - `CONVERT_PANELTYPE_TO_MATRIXPANELWIDTH` - What's the width of your panel? (This doesn't have to be exact for non-multi-row-scan panels, 32 is used by default
   - `CONVERT_PANELTYPE_TO_MATRIXPHYSICALROWSPERREFRESHROW` - how many physical rows get lit up with one address?  (how many rows are in the diagram you made ab
-- Open `PanelMaps.h`
-- Add new case for your new panelType, returning your new panelMap
+- Open `PanelMaps.cpp`
+  - Add your map with a unique name
+  - Add new case for your new panelType to `getMultiRowRefreshPanelMap()`, returning your new panelMap
 - Now test your new panelType with the `MODE_MAP_TESTING` mode of this sketch
 
 Testing Example 32x16 /2 Panel:

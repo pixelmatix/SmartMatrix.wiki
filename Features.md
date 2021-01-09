@@ -86,6 +86,8 @@ const uint32_t kMatrixOptions = (SM_HUB75_OPTIONS_NONE);        // see docs for 
         - `SM_PANELTYPE_HUB12_16ROW_32COL_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V2`
+        - `SM_PANELTYPE_HUB75_32ROW_64COL_MOD8SCAN`
+        - `SM_PANELTYPE_HUB75_64ROW_64COL_MOD16SCAN`
     - These values are used just for reverse engineering your Multi Row Panel using the `MultiRowRefreshMapping` example sketch
         - `SM_PANELTYPE_HUB75_4ROW_MOD2SCAN`
         - `SM_PANELTYPE_HUB75_8ROW_MOD4SCAN`

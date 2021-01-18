@@ -333,7 +333,7 @@ rgb24 fullRed = {0xff, 0, 0};
 rgb24 halfRed = {0xff/2, 0, 0};
 rgb24 quarterRed = {0xff/4, 0, 0};
 
-backgroundLayer.setColorCorrection(false);
+backgroundLayer.enableColorCorrection(false);
 backgroundLayer.drawRectangle(0,0, matrix.getScreenHeight(), matrix.getScreenWidth()/3, fullRed);
 backgroundLayer.drawRectangle(matrix.getScreenWidth()/3,0, backgroundLayer.getScreenHeight(), matrix.getScreenWidth()/3, halfRed);
 backgroundLayer.drawRectangle(matrix.getScreenWidth()/3*2,0, backgroundLayer.getScreenHeight(), matrix.getScreenWidth()/3, quarterRed);
@@ -344,7 +344,7 @@ The red rectangle on the left is twice as bright as the one in the middle, and f
 
 Add this to the code to try it again with color correction enabled:
 ```
-backgroundLayer.setColorCorrection(true);
+backgroundLayer.enableColorCorrection(true);
 ```
 
 ### Chaining and Stacking Multiple Panels

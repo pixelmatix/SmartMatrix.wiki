@@ -6,9 +6,9 @@ HUB75 connectors usually have the same order of RGB colors on the pinout, but oc
 
 1. Get a sketch working on your panel, so you know which MatrixHardware file is appropriate for your panel.
 2. Figure out which colors are swapped, e.g. you can print the string "RED" to the screen with color set to red, and see what color it shows up on your screen, repeating for the color colors.
-3. Copy the MatrixHardware file from SmartMatrix Library into your sketch folder, and give it a unique name (maybe adding `_BGR` to the name if your color order is reversed from normal RGB)
+3. Copy the MatrixHardware file from SmartMatrix Library into your sketch folder, and give it a unique name e.g. adding `_BGR` to the name if your color order is reversed from normal RGB
 5. Edit the MatrixHardware file to print a custom message on compilation, e.g. instead of `#pragma message "MatrixHardware: SmartLED Shield for Teensy 4 (V5)"`, it would say `#pragma message "MatrixHardware: SmartLED Shield for Teensy 4 (V5) with BGR Color Order"`
-4. Change your sketch to use the local MatrixHardware file, e.g. `#include <MatrixHardware_Teensy3_ShieldV4.h>` would change to `#include <MatrixHardware_Teensy3_ShieldV4_BGR.h"`
+4. Change your sketch to use the local MatrixHardware file, e.g. `#include <MatrixHardware_Teensy3_ShieldV4.h>` would change to `#include "MatrixHardware_Teensy3_ShieldV4_BGR.h"`
 5. Test to make sure the sketch still compiles, and you get the custom error message you saw above
 6. Now edit the MatrixHardwareFile to swap the color order.  Find the section labeled `// these defines control the color channel assignments - if your panel has non-standard RGB order, swap signals here`.  You can connect the color signal to the color pin.  e.g. if your red and blue colors are swapped, your defines would look like this:
 

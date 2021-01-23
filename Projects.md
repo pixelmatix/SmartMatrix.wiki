@@ -38,6 +38,14 @@ https://www.youtube.com/watch?v=y1Dur1CGF1s
 
 https://www.creativeapplications.net/processing/physicalising-a-pixel-led-matrix-display-tutorial-document-1-workshop/
 
+## Mark Estes' 128x160 Matrix with Custom Patterns
+
+![](photos/MarcEstes160x128.mp4)
+
+https://www.facebook.com/groups/LEDSAREAWESOME/permalink/1528681850660602/
+
+https://github.com/marcmerlin/FastLED_NeoMatrix_SmartMatrix_LEDMatrix_GFX_Demos/tree/master/LEDMatrix/Table_Mark_Estes56
+
 ## Please Add Your Projects To The Wiki!
 
 If you have a link to your project, or just want to add details here, please do!  The Wiki is open for editing.

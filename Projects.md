@@ -40,11 +40,13 @@ https://www.creativeapplications.net/processing/physicalising-a-pixel-led-matrix
 
 ## Mark Estes' 128x160 Matrix with Custom Patterns
 
-![](photos/MarcEstes160x128.mp4)
+![](photos/MarkEstes160x128.gif)
 
 https://www.facebook.com/groups/LEDSAREAWESOME/permalink/1528681850660602/
 
 https://github.com/marcmerlin/FastLED_NeoMatrix_SmartMatrix_LEDMatrix_GFX_Demos/tree/master/LEDMatrix/Table_Mark_Estes56
+
+(Mark is frequently updating his code, check for a newer repository in the same directory in case `Table_Mark_Estes56` isn't the latest)
 
 ## Please Add Your Projects To The Wiki!
 

@@ -26,6 +26,8 @@ Try these existing maps for multi-row panels:
 - `SM_PANELTYPE_HUB75_32ROW_64COL_MOD8SCAN`
 - `SM_PANELTYPE_HUB75_64ROW_64COL_MOD16SCAN`
 
+Note: `SM_HUB75_OPTIONS_C_SHAPE_STACKING` isn't compatible with panels that require the Multi Row Refresh Mapping feature
+
 ## How to use MultiRowRefreshMapping sketch
 
 (Note this isn't a very easy process.  If you're having trouble with it, please post to [SmartMatrix Community](https://community.pixelmatix.com) and be as detailed as you can with how far you got, where you need help, or where the instructions are confusing)

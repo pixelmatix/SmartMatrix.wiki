@@ -1,5 +1,9 @@
 _Todo: describe the hardware header file here. Describe user-configurable settings and how to create a custom hardware header._
 
+### SmartLED Shield Hardware Details
+
+Details for the SmartLED Shield Hardware is hosted on another site: [SmartMatrix Docs](http://docs.pixelmatix.com/SmartMatrix/shieldref.html)
+
 ### How to Swap Color Order on HUB75 Connector
 
 HUB75 connectors usually have the same order of RGB colors on the pinout, but occasionally a manufacturer will ship a panel with the wrong color order.  There's an easy fix for the Teensy platforms, but this hasn't been added to ESP32 yet.

@@ -36,4 +36,6 @@ See [MIGRATION doc](https://github.com/pixelmatix/SmartMatrix/MIGRATION.md)
 * See [[Features]] for a description of the major features of the library.
 * See [[APA102 LEDs]] for information on connecting APA102 individually addressable LED strips to the SmartLED Shield.
 * [[Troubleshooting]]
+* Note: Details for the SmartLED Shield Hardware is hosted on another site: [SmartMatrix Docs](http://docs.pixelmatix.com/SmartMatrix/shieldref.html)
+
 

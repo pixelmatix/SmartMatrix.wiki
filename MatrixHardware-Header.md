@@ -2,7 +2,7 @@ _Todo: describe the hardware header file here. Describe user-configurable settin
 
 ### SmartLED Shield Hardware Details
 
-Details for the SmartLED Shield Hardware is hosted on another site: [SmartMatrix Docs](http://docs.pixelmatix.com/SmartMatrix/shieldref.html)
+Documentation for the SmartLED Shield Hardware is hosted on another site: [SmartMatrix Docs](http://docs.pixelmatix.com/SmartMatrix/shieldref.html)
 
 ### How to Swap Color Order on HUB75 Connector
 

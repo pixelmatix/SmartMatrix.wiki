@@ -52,6 +52,7 @@ Panels with a FM6126A chipset require a special initialization sequence to be se
 
 - Teensy platforms: supported
 - ESP32: limited support, see [this discussion](https://github.com/pixelmatix/SmartMatrix/issues/78#issuecomment-629366271)
+- Add to `kMatrixOptions`: `SM_HUB75_OPTIONS_FM6126A_RESET_AT_START`
 
 ### Multi-Row Panels
 
@@ -93,4 +94,4 @@ Reference: https://community.pixelmatix.com/t/new-p2-1-32-scan-64-64-led-panel-w
 Here's an incomplete list of chipsets that are known to be incompatible:
 
 - ICN2038S
-- FM6126A (limited compatibility)
+- FM6126A (limited compatibility) - search for `SM_HUB75_OPTIONS_FM6126A_RESET_AT_START` in [[Features]]

@@ -1,4 +1,4 @@
-# SmartMatrix Wiki
+# SmartMatrix Library Wiki
 
 This Wiki is the home of SmartMatrix Library documentation as of the SmartMatrix 4.0 release.
 

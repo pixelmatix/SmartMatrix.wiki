@@ -6,7 +6,7 @@ Documentation for the SmartLED Shield Hardware is hosted on another site: [Smart
 
 ### How to Swap Color Order on HUB75 Connector
 
-HUB75 connectors usually have the same order of RGB colors on the pinout, but occasionally a manufacturer will ship a panel with the wrong color order.  There's an easy fix for the Teensy platforms, but this hasn't been added to ESP32 yet.
+HUB75 connectors usually have the same order of RGB colors on the pinout, but occasionally a manufacturer will ship a panel with the wrong color order.  There's an easy fix for the Teensy platforms, but this hasn't been added to ESP32 yet, so you'll have to [change the code manually](https://community.pixelmatix.com/t/dim-display-with-fm6126b-chips/1034/9?u=louis).
 
 1. Get a sketch working on your panel, so you know which MatrixHardware file is appropriate for your panel.
 2. Figure out which colors are swapped, e.g. you can print the string "RED" to the screen with color set to red, and see what color it shows up on your screen, repeating for the color colors.

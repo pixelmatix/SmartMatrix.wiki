@@ -38,6 +38,10 @@ https://www.youtube.com/watch?v=y1Dur1CGF1s
 
 https://www.creativeapplications.net/processing/physicalising-a-pixel-led-matrix-display-tutorial-document-1-workshop/
 
+Archived version as it's now behind a paywall:
+
+https://web.archive.org/web/20210224232125/https://www.creativeapplications.net/processing/physicalising-a-pixel-led-matrix-display-tutorial-document-1-workshop/
+
 ## Mark Estes' 128x160 Matrix with Custom Patterns
 
 ![](photos/MarkEstes160x128.gif)

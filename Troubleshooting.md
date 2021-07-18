@@ -9,5 +9,7 @@ Some HUB75 panels have been manufactured with color channels that do not match t
 ### My panel is too dim
 _Todo: try decreasing refresh rate or refresh depth to increase overall brightness._
 
+This is sometimes an effect of an uninitialized FM6126A/B panel
+
 ### My panel is flickering
 _Todo: Try increasing refresh rate above 120 Hz. If SmartMatrix is not able to sustain that refresh rate it will decrease to a rate that may have noticeable flicker. Try decreasing the refresh depth to increase the max refresh rate. Try overclocking the microcontroller._

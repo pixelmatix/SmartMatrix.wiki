@@ -86,6 +86,7 @@ const uint32_t kMatrixOptions = (SM_HUB75_OPTIONS_NONE);        // see docs for 
         - `SM_PANELTYPE_HUB12_16ROW_32COL_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V2`
+        - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V3`
         - `SM_PANELTYPE_HUB75_32ROW_64COL_MOD8SCAN`
         - `SM_PANELTYPE_HUB75_64ROW_64COL_MOD16SCAN`
     - These values are used just for reverse engineering your Multi Row Panel using the `MultiRowRefreshMapping` example sketch
@@ -391,7 +392,7 @@ Set multiple options like this:
 **Panel Type Options**
 
 - `SM_HUB75_OPTIONS_FM6126A_RESET_AT_START`
-    - This sends the FM6126A Reset signal at start, use this if your panel has the FM6126A and is blank or doesn't display correctly without this option.  See [[HUB75 Panels]] for more details
+    - This sends the FM6126A Reset signal at start, use this if your panel has the FM6126A/FM6126B and is blank or doesn't display correctly without this option.  See [[HUB75 Panels]] for more details
 - `SM_HUB75_OPTIONS_HUB12_MODE`
     - This advanced option enables limited support for HUB12 panels (search [SmartMatrix Community](https://community.pixelmatix.com) for more details)
 

@@ -1,6 +1,6 @@
 _Todo: describe the hardware header file here. Describe user-configurable settings and how to create a custom hardware header._
 
-### SmartLED Shield Hardware Details
+### SmartLED Shield Hardware
 
 Documentation for the SmartLED Shield Hardware is hosted on another site: [SmartMatrix Docs](http://docs.pixelmatix.com/SmartMatrix/shieldref.html)
 

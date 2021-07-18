@@ -46,12 +46,14 @@ The panels sold by Adafruit and SparkFun all have these characteristics and are 
 
 HUB75 manufacturers started making panels that didn't follow the above "rules", and SmartMatrix Library may not be able to support them.  When you order panels from Aliexpress or other vendors, you're taking a chance as the vendors typically just send whatever panels they have in stock, not necessarily matching the photos or specifications they list, even if you request a panel with a specific chipset or configuration.
 
-### FM6126A
+### FM6126A/FM6126B
 
-Panels with a FM6126A chipset require a special initialization sequence to be sent before starting SmartMatrix Library.  Without the sequence, the panels may display seemingly random pixels, or be completely blank.  There is initial support for this in SmartMatrix Library 4.0, but not for all platforms:
+Panels with a FM6126A/FM6126B chipset require a special initialization sequence to be sent before starting SmartMatrix Library.  Without the sequence, the panels may display seemingly random pixels, or be completely blank.  There is initial support for this in SmartMatrix Library 4.0, but not for all platforms:
 
 - Teensy platforms: supported
 - ESP32: limited support, see [this discussion](https://github.com/pixelmatix/SmartMatrix/issues/78#issuecomment-629366271)
+    - Also note that if you're using a SmartLED Shield or the latch circuit with an ESP32, you may need to modify your circuit and Hardware header file to define and use the `CLK_MANUAL_PIN`.  See more details [here](https://community.pixelmatix.com/t/dim-display-with-fm6126b-chips/1034/8?u=louis)
+
 - Add to `kMatrixOptions`: `SM_HUB75_OPTIONS_FM6126A_RESET_AT_START`
 
 ### Multi-Row Panels
@@ -95,3 +97,5 @@ Here's an incomplete list of chipsets that are known to be incompatible:
 
 - ICN2038S
 - FM6126A (limited compatibility) - search for `SM_HUB75_OPTIONS_FM6126A_RESET_AT_START` in [[Features]]
+- TC7558N used in "AB"/"AC"/"ABC" panels(?)
+- GS6238S - though there may be [a possible fix](https://community.pixelmatix.com/t/odd-colour-rendering-gs6238s-fix/1010/15?u=louis)

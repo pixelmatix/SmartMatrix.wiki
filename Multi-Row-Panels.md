@@ -81,6 +81,10 @@ Map corresponding to this example panel and the example photo:
   {0, 0, 0}   // last entry is all zeros
 ```
 
+Panels Using Alt Addressing
+
+If you see a column of pixels (2 or 4) lighting up, instead of a single pixel, your panel likely uses an alt addressing mode (where instead of the address being output binary encoded over the address lines, each address line corresponds to a row, and you ground a single address line to select a row).  This has only been seen on /2 and /4 panels.  Choose a panel type with alt addressing, e.g. SMARTMATRIX_HUB75_4ROW_MOD2SCAN_ALT_ADDX for reverse engineering, and you should see only one pixel light up instead of a column at a time.  If your panel uses alt addressing, make sure you follow the step for PANEL_USES_ALT_ADDRESSING_MODE when you add a new map.
+
 Add this map and panel definition to SmartMatrix Library:
 
 - Open `SmartMatrixCommonHub75.h`, add a new definition at the top for your panel.  Give it the format

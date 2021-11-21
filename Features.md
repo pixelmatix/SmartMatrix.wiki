@@ -83,16 +83,20 @@ const uint32_t kMatrixOptions = (SM_HUB75_OPTIONS_NONE);        // see docs for 
         - `SM_PANELTYPE_HUB75_64ROW_MOD32SCAN`
     - Some panels light up more than two rows at a time, and have more complex mapping.  See details in [[Hub75-Panels]] and [[Multi-Row-Panels]].
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD2SCAN`
+        - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD2SCAN_V2`
         - `SM_PANELTYPE_HUB12_16ROW_32COL_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V2`
         - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V3`
+        - `SM_PANELTYPE_HUB75_16ROW_32COL_MOD4SCAN_V4`
         - `SM_PANELTYPE_HUB75_32ROW_64COL_MOD8SCAN`
         - `SM_PANELTYPE_HUB75_64ROW_64COL_MOD16SCAN`
     - These values are used just for reverse engineering your Multi Row Panel using the `MultiRowRefreshMapping` example sketch
         - `SM_PANELTYPE_HUB75_4ROW_MOD2SCAN`
         - `SM_PANELTYPE_HUB75_8ROW_MOD4SCAN`
         - `SM_PANELTYPE_HUB75_2ROW_MOD1SCAN`
+        - `SM_PANELTYPE_HUB75_4ROW_MOD2SCAN_ALT_ADDX`
+        - `SM_PANELTYPE_HUB75_8ROW_MOD4SCAN_ALT_ADDX`
     - Note for backwards compatibility with SmartMatrix Library 3.x, you can use `SMARTMATRIX_HUB75` instead of `SM_PANELTYPE_HUB75`, e.g. `SMARTMATRIX_HUB75_32ROW_MOD16SCAN`
 - `kMatrixOptions`
     - See more details [below](#Matrix-Initialization-Options)

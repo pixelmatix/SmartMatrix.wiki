@@ -99,3 +99,4 @@ Here's an incomplete list of chipsets that are known to be incompatible:
 - FM6126A (limited compatibility) - search for `SM_HUB75_OPTIONS_FM6126A_RESET_AT_START` in [[Features]]
 - TC7558N used in "AB"/"AC"/"ABC" panels(?)
 - GS6238S - though there may be [a possible fix](https://community.pixelmatix.com/t/odd-colour-rendering-gs6238s-fix/1010/15?u=louis)
+- [ICN2053](https://community.pixelmatix.com/t/hub75e-with-icn2153-chipset/1203/)

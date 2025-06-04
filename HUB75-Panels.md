@@ -100,3 +100,5 @@ Here's an incomplete list of chipsets that are known to be incompatible:
 - TC7558N used in "AB"/"AC"/"ABC" panels(?)
 - GS6238S - though there may be [a possible fix](https://community.pixelmatix.com/t/odd-colour-rendering-gs6238s-fix/1010/15?u=louis)
 - [ICN2053](https://community.pixelmatix.com/t/hub75e-with-icn2153-chipset/1203/)
+
+There’s a newer type of panel with height that’s not a power of 2 (e.g. 16/32/64/128).  If you see a panel with dimensions like 160x80, this won’t be supported 
